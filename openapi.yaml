@@ -1,0 +1,11 @@
+openapi: 3.1.0
+info:
+  title: test-public-repo API
+  version: 0.0.0
+  description: >-
+    No HTTP API surface was found in this repository. The repository contains
+    only Markdown documentation files and a single trivial JavaScript file
+    (testjs.js) that performs arithmetic and console logging. There are no route
+    declarations, HTTP server setup, controllers, or handlers of any kind, so no
+    endpoints can be documented.
+paths: {}
